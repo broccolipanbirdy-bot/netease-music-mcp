@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "packages": {
+    "node": "22"
+  },
+  "steps": {
+    "build": {
+      "commands": [
+        "...",
+        "node --version && npm --version",
+        "cd together/nim && npm install --ignore-scripts && node node_modules/node-nim/script/download-sdk.js"
+      ]
+    }
+  }
+}
